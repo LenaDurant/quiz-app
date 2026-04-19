@@ -1,7 +1,7 @@
 {
   "name": "react-quiz-app",
   "version": "1.0.0",
-  "homepage": "https://lenadurant.github.io/quiz-app/",
+  "homepage": "https://lenadurant.github.io/quiz-app",
   "main": "index.js",
   "scripts": {
     "start": "expo start",
