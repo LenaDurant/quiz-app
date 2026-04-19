@@ -1,11 +1,13 @@
 {
   "name": "react-quiz-app",
   "version": "1.0.0",
+  "homepage": "https://lenadurant.github.io/quiz-app",
   "main": "index.js",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
+    "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "web": "expo start --web"
   },
@@ -27,5 +29,8 @@
     "react-native-web": "^0.21.0",
     "react-test-renderer": "19.1.0"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
 }
